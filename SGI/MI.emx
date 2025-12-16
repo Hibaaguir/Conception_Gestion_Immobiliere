@@ -1,0 +1,767 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--xtools2_universal_type_manager-->
+<!--Rational Software Architect Designer 9.7.0-->
+<?com.ibm.xtools.emf.core.signature <signature id="com.ibm.xtools.mmi.ui.signatures.diagram" version="7.0.0"><feature description="" name="Rational Modeling Platform (com.ibm.xtools.rmp)" url="" version="7.0.0"/></signature>?>
+<?com.ibm.xtools.emf.core.signature <signature id="com.ibm.xtools.uml.msl.model" version="7.0.0"><feature description="" name="com.ibm.xtools.ruml.feature" url="" version="7.0.0"/></signature>?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Standard="http://www.eclipse.org/uml2/schemas/Standard/1" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.2/notation" xmlns:uml="http://www.eclipse.org/uml2/3.0.0/UML" xmlns:umlnotation="http://www.ibm.com/xtools/1.5.3/Umlnotation" xsi:schemaLocation="http://www.eclipse.org/uml2/schemas/Standard/1 pathmap://UML_PROFILES/Standard.profile.uml#_yzU58YinEdqtvbnfB2L_5w">
+  <uml:Model xmi:id="_FZIeAieAEfCDFeDxjj7ieA" name="MI" viewpoint="composants(logiciel)">
+    <eAnnotations xmi:id="_FZIeAyeAEfCDFeDxjj7ieA" source="uml2.diagrams">
+      <contents xmi:type="umlnotation:UMLDiagram" xmi:id="__KCXICeCEfCDFeDxjj7ieA" type="Freeform" name="tracabilité MC-MI de cu rechercher des biens">
+        <children xmi:type="umlnotation:UMLShape" xmi:id="_HgBxsCeDEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_HgBxsieDEfCDFeDxjj7ieA" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_HgBxsyeDEfCDFeDxjj7ieA" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_HgBxtCeDEfCDFeDxjj7ieA" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_HgBxtSeDEfCDFeDxjj7ieA" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_HgBxtieDEfCDFeDxjj7ieA" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_HgBxtyeDEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_HgLisCeDEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_HgLisSeDEfCDFeDxjj7ieA" visible="false" type="SignalCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_HgLisieDEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+          <element xmi:type="uml:Class" href="MC.emx#_RrDZUCbVEfC-xsWkQ3D2wQ?MC/IUpaged'accueil?"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HgBxsSeDEfCDFeDxjj7ieA" x="-1584" y="924"/>
+        </children>
+        <children xmi:type="umlnotation:UMLShape" xmi:id="_Ih0l4CeDEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_Ih0l4ieDEfCDFeDxjj7ieA" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_Ih0l4yeDEfCDFeDxjj7ieA" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ih0l5CeDEfCDFeDxjj7ieA" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ih0l5SeDEfCDFeDxjj7ieA" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ih0l5ieDEfCDFeDxjj7ieA" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_Ih0l5yeDEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_Ih0l6CeDEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_Ih0l6SeDEfCDFeDxjj7ieA" visible="false" type="SignalCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_Ih0l6ieDEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+          <element xmi:type="uml:Class" href="MC.emx#_j5Z5wCbNEfC-xsWkQ3D2wQ?MC/IUrecherche?"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Ih0l4SeDEfCDFeDxjj7ieA" x="4092" y="924"/>
+        </children>
+        <children xmi:type="umlnotation:UMLShape" xmi:id="_JxbzoCeDEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_JxbzoieDEfCDFeDxjj7ieA" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_JxbzoyeDEfCDFeDxjj7ieA" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_JxbzpCeDEfCDFeDxjj7ieA" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_JxbzpSeDEfCDFeDxjj7ieA" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_JxbzpieDEfCDFeDxjj7ieA" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_JxbzpyeDEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_JxbzqCeDEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_JxbzqSeDEfCDFeDxjj7ieA" visible="false" type="SignalCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_JxbzqieDEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+          <element xmi:type="uml:Class" href="MC.emx#_nCbgMCbNEfC-xsWkQ3D2wQ?MC/controlleur?"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JxbzoSeDEfCDFeDxjj7ieA" x="8976" y="924"/>
+        </children>
+        <children xmi:type="umlnotation:UMLShape" xmi:id="_KXS5wCeDEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_KXS5wieDEfCDFeDxjj7ieA" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_KXS5wyeDEfCDFeDxjj7ieA" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_KXS5xCeDEfCDFeDxjj7ieA" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_KXS5xSeDEfCDFeDxjj7ieA" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_KXS5xieDEfCDFeDxjj7ieA" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_KXS5xyeDEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_KXS5yCeDEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_KXS5ySeDEfCDFeDxjj7ieA" visible="false" type="SignalCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_KXS5yieDEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+          <element xmi:type="uml:Class" href="MC.emx#_psMXwCbNEfC-xsWkQ3D2wQ?MC/Basebiensimmo?"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KXS5wSeDEfCDFeDxjj7ieA" x="22308" y="792"/>
+        </children>
+        <children xmi:type="umlnotation:UMLShape" xmi:id="_LDaY4CeDEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_LDaY4ieDEfCDFeDxjj7ieA" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_LDaY4yeDEfCDFeDxjj7ieA" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_LDaY5CeDEfCDFeDxjj7ieA" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_LDaY5SeDEfCDFeDxjj7ieA" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_LDaY5ieDEfCDFeDxjj7ieA" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_LDaY5yeDEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_LDaY6CeDEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_LDaY6SeDEfCDFeDxjj7ieA" visible="false" type="SignalCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_LDaY6ieDEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+          <element xmi:type="uml:Class" href="MC.emx#_L4WykCcwEfCU6IGeBV9U7Q?MC/MoteurRecherche?"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_LDaY4SeDEfCDFeDxjj7ieA" x="14124" y="924"/>
+        </children>
+        <children xmi:type="umlnotation:UMLShape" xmi:id="_LgCDcCeDEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_LgCDcieDEfCDFeDxjj7ieA" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_LgCDcyeDEfCDFeDxjj7ieA" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_LgCDdCeDEfCDFeDxjj7ieA" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_LgCDdSeDEfCDFeDxjj7ieA" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_LgCDdieDEfCDFeDxjj7ieA" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_LgCDdyeDEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_LgCDeCeDEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_LgCDeSeDEfCDFeDxjj7ieA" visible="false" type="SignalCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_LgCDeieDEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+          <element xmi:type="uml:Class" href="MC.emx#_oclTkCbZEfC-xsWkQ3D2wQ?MC/Resultat?"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_LgCDcSeDEfCDFeDxjj7ieA" x="33396" y="792"/>
+        </children>
+        <children xmi:type="umlnotation:UMLComponent" xmi:id="_Vt03sCeEEfCDFeDxjj7ieA" element="_JcBZwCeCEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_Vt-BoCeEEfCDFeDxjj7ieA" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_Vt-BoSeEEfCDFeDxjj7ieA" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Vt-BoieEEfCDFeDxjj7ieA" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Vt-BoyeEEfCDFeDxjj7ieA" type="Kind"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Vt-BpCeEEfCDFeDxjj7ieA" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Vt-BpSeEEfCDFeDxjj7ieA" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_Vt-BpieEEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_Vt-BpyeEEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_Vt-BqCeEEfCDFeDxjj7ieA" visible="false" type="RealizationListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_Vt-BqSeEEfCDFeDxjj7ieA" visible="false" type="RequiredInterfaceListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_Vt-BqieEEfCDFeDxjj7ieA" visible="false" type="ProvidedInterfaceListCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_Vt-BqyeEEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Vt03sSeEEfCDFeDxjj7ieA" x="31020" y="8184"/>
+        </children>
+        <children xmi:type="umlnotation:UMLComponent" xmi:id="_WUbksCeEEfCDFeDxjj7ieA" element="_5buJcCeCEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_WUbksieEEfCDFeDxjj7ieA" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_WUbksyeEEfCDFeDxjj7ieA" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_WUbktCeEEfCDFeDxjj7ieA" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_WUbktSeEEfCDFeDxjj7ieA" type="Kind"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_WUbktieEEfCDFeDxjj7ieA" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_WUbktyeEEfCDFeDxjj7ieA" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_WUbkuCeEEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_WUbkuSeEEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_WUbkuieEEfCDFeDxjj7ieA" visible="false" type="RealizationListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_WUbkuyeEEfCDFeDxjj7ieA" visible="false" type="RequiredInterfaceListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_WUbkvCeEEfCDFeDxjj7ieA" visible="false" type="ProvidedInterfaceListCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_WUbkvSeEEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WUbksSeEEfCDFeDxjj7ieA" x="15180" y="8316" width="3515" height="1686"/>
+        </children>
+        <children xmi:type="umlnotation:UMLComponent" xmi:id="_WrFKICeEEfCDFeDxjj7ieA" element="_9v_QcCeBEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_WrFKIieEEfCDFeDxjj7ieA" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_WrFKIyeEEfCDFeDxjj7ieA" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_WrFKJCeEEfCDFeDxjj7ieA" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_WrFKJSeEEfCDFeDxjj7ieA" type="Kind"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_WrFKJieEEfCDFeDxjj7ieA" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_WrFKJyeEEfCDFeDxjj7ieA" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_WrFKKCeEEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_WrFKKSeEEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_WrFKKieEEfCDFeDxjj7ieA" visible="false" type="RealizationListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_WrFKKyeEEfCDFeDxjj7ieA" visible="false" type="RequiredInterfaceListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_WrFKLCeEEfCDFeDxjj7ieA" visible="false" type="ProvidedInterfaceListCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_WrFKLSeEEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WrFKISeEEfCDFeDxjj7ieA" x="3564" y="8448"/>
+        </children>
+        <children xmi:type="umlnotation:UMLComponent" xmi:id="_XAjD0CeEEfCDFeDxjj7ieA" element="_7EU7cCeBEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_XAjD0ieEEfCDFeDxjj7ieA" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_XAjD0yeEEfCDFeDxjj7ieA" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_XAjD1CeEEfCDFeDxjj7ieA" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_XAjD1SeEEfCDFeDxjj7ieA" type="Kind"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_XAjD1ieEEfCDFeDxjj7ieA" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_XAjD1yeEEfCDFeDxjj7ieA" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_XAjD2CeEEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_XAjD2SeEEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_XAjD2ieEEfCDFeDxjj7ieA" visible="false" type="RealizationListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_XAjD2yeEEfCDFeDxjj7ieA" visible="false" type="RequiredInterfaceListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_XAjD3CeEEfCDFeDxjj7ieA" visible="false" type="ProvidedInterfaceListCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_XAjD3SeEEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_XAjD0SeEEfCDFeDxjj7ieA" x="-2112" y="8448" width="5498" height="1450"/>
+        </children>
+        <children xmi:type="umlnotation:UMLComponent" xmi:id="_XUONwCeEEfCDFeDxjj7ieA" element="_R-rXUCeCEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_XUONwieEEfCDFeDxjj7ieA" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_XUONwyeEEfCDFeDxjj7ieA" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_XUONxCeEEfCDFeDxjj7ieA" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_XUONxSeEEfCDFeDxjj7ieA" type="Kind"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_XUONxieEEfCDFeDxjj7ieA" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_XUONxyeEEfCDFeDxjj7ieA" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_XUONyCeEEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_XUX-wCeEEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_XUX-wSeEEfCDFeDxjj7ieA" visible="false" type="RealizationListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_XUX-wieEEfCDFeDxjj7ieA" visible="false" type="RequiredInterfaceListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_XUX-wyeEEfCDFeDxjj7ieA" visible="false" type="ProvidedInterfaceListCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_XUX-xCeEEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_XUONwSeEEfCDFeDxjj7ieA" x="9108" y="8448"/>
+        </children>
+        <children xmi:type="umlnotation:UMLComponent" xmi:id="_Xy7jACeEEfCDFeDxjj7ieA" element="_v5e-MCeCEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_Xy7jAieEEfCDFeDxjj7ieA" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_Xy7jAyeEEfCDFeDxjj7ieA" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Xy7jBCeEEfCDFeDxjj7ieA" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Xy7jBSeEEfCDFeDxjj7ieA" type="Kind"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Xy7jBieEEfCDFeDxjj7ieA" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Xy7jByeEEfCDFeDxjj7ieA" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_Xy7jCCeEEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_Xy7jCSeEEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_Xy7jCieEEfCDFeDxjj7ieA" visible="false" type="RealizationListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_Xy7jCyeEEfCDFeDxjj7ieA" visible="false" type="RequiredInterfaceListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_Xy7jDCeEEfCDFeDxjj7ieA" visible="false" type="ProvidedInterfaceListCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_Xy7jDSeEEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Xy7jASeEEfCDFeDxjj7ieA" x="25080" y="8316"/>
+        </children>
+        <children xmi:type="umlnotation:UMLComponent" xmi:id="_YKegUCeEEfCDFeDxjj7ieA" element="_sSVRUCeCEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_YKegUieEEfCDFeDxjj7ieA" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_YKegUyeEEfCDFeDxjj7ieA" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_YKegVCeEEfCDFeDxjj7ieA" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_YKegVSeEEfCDFeDxjj7ieA" type="Kind"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_YKegVieEEfCDFeDxjj7ieA" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_YKegVyeEEfCDFeDxjj7ieA" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_YKegWCeEEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_YKegWSeEEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_YKegWieEEfCDFeDxjj7ieA" visible="false" type="RealizationListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_YKoRUCeEEfCDFeDxjj7ieA" visible="false" type="RequiredInterfaceListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_YKoRUSeEEfCDFeDxjj7ieA" visible="false" type="ProvidedInterfaceListCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_YKoRUieEEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YKegUSeEEfCDFeDxjj7ieA" x="19008" y="8316"/>
+        </children>
+        <children xmi:type="umlnotation:UMLComponent" xmi:id="_5HlakCeEEfCDFeDxjj7ieA" element="_2dFjMCeEEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_5HvLkCeEEfCDFeDxjj7ieA" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_5HvLkSeEEfCDFeDxjj7ieA" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_5HvLkieEEfCDFeDxjj7ieA" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_5HvLkyeEEfCDFeDxjj7ieA" type="Kind"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_5HvLlCeEEfCDFeDxjj7ieA" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_5HvLlSeEEfCDFeDxjj7ieA" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_5HvLlieEEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_5HvLlyeEEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_5HvLmCeEEfCDFeDxjj7ieA" visible="false" type="RealizationListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_5HvLmSeEEfCDFeDxjj7ieA" visible="false" type="RequiredInterfaceListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_5HvLmieEEfCDFeDxjj7ieA" visible="false" type="ProvidedInterfaceListCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_5HvLmyeEEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_5HlakSeEEfCDFeDxjj7ieA" x="35376" y="8184"/>
+        </children>
+        <element xsi:nil="true"/>
+        <edges xmi:type="umlnotation:UMLConnector" xmi:id="_ivHuUCeFEfCDFeDxjj7ieA" element="_iu-kYCeFEfCDFeDxjj7ieA" source="_5HlakCeEEfCDFeDxjj7ieA" target="_LgCDcCeDEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+          <children xmi:type="notation:DecorationNode" xmi:id="_ivHuUieFEfCDFeDxjj7ieA" type="NameLabel">
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_ivHuVCeFEfCDFeDxjj7ieA" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_ivHuVSeFEfCDFeDxjj7ieA" type="Name"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ivHuUyeFEfCDFeDxjj7ieA" y="-186"/>
+          </children>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ivHuUSeFEfCDFeDxjj7ieA" points="[-14, -18, 199, 273]$[-206, -279, 7, 12]"/>
+        </edges>
+        <edges xmi:type="umlnotation:UMLConnector" xmi:id="_jx6oESeFEfCDFeDxjj7ieA" element="_jx6oECeFEfCDFeDxjj7ieA" source="_Vt03sCeEEfCDFeDxjj7ieA" target="_LgCDcCeDEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+          <children xmi:type="notation:DecorationNode" xmi:id="_jx6oEyeFEfCDFeDxjj7ieA" type="NameLabel">
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_jx6oFSeFEfCDFeDxjj7ieA" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_jx6oFieFEfCDFeDxjj7ieA" type="Name"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_jx6oFCeFEfCDFeDxjj7ieA" y="-186"/>
+          </children>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_jx6oEieFEfCDFeDxjj7ieA" points="[-4, -18, 86, 273]$[-48, -281, 42, 10]"/>
+        </edges>
+        <edges xmi:type="umlnotation:UMLConnector" xmi:id="_sYDXcSeFEfCDFeDxjj7ieA" element="_sYDXcCeFEfCDFeDxjj7ieA" source="_YKegUCeEEfCDFeDxjj7ieA" target="_KXS5wCeDEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+          <children xmi:type="notation:DecorationNode" xmi:id="_sYDXcyeFEfCDFeDxjj7ieA" type="NameLabel">
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_sYDXdSeFEfCDFeDxjj7ieA" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_sYDXdieFEfCDFeDxjj7ieA" type="Name"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sYDXdCeFEfCDFeDxjj7ieA" y="-186"/>
+          </children>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_sYDXcieFEfCDFeDxjj7ieA" points="[3, -18, -47, 278]$[50, -284, 0, 12]"/>
+        </edges>
+        <edges xmi:type="umlnotation:UMLConnector" xmi:id="_ukn8sSeFEfCDFeDxjj7ieA" element="_ukn8sCeFEfCDFeDxjj7ieA" source="_Xy7jACeEEfCDFeDxjj7ieA" target="_KXS5wCeDEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+          <children xmi:type="notation:DecorationNode" xmi:id="_ukn8syeFEfCDFeDxjj7ieA" type="NameLabel">
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_ukn8tSeFEfCDFeDxjj7ieA" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_ukn8tieFEfCDFeDxjj7ieA" type="Name"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ukn8tCeFEfCDFeDxjj7ieA" y="-186"/>
+          </children>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ukn8sieFEfCDFeDxjj7ieA" points="[-4, -18, 98, 278]$[-40, -291, 62, 5]"/>
+        </edges>
+        <edges xmi:type="umlnotation:UMLConnector" xmi:id="_x6aMwSeFEfCDFeDxjj7ieA" element="_x6aMwCeFEfCDFeDxjj7ieA" source="_XUONwCeEEfCDFeDxjj7ieA" target="_JxbzoCeDEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+          <children xmi:type="notation:DecorationNode" xmi:id="_x6aMwyeFEfCDFeDxjj7ieA" type="NameLabel">
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_x6aMxSeFEfCDFeDxjj7ieA" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_x6aMxieFEfCDFeDxjj7ieA" type="Name"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_x6aMxCeFEfCDFeDxjj7ieA" y="-186"/>
+          </children>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_x6aMwieFEfCDFeDxjj7ieA" points="[1, -18, 2, 278]$[49, -302, 50, -6]"/>
+        </edges>
+        <edges xmi:type="umlnotation:UMLConnector" xmi:id="_0BbjoCeFEfCDFeDxjj7ieA" element="_0BXSMCeFEfCDFeDxjj7ieA" source="_WUbksCeEEfCDFeDxjj7ieA" target="_LDaY4CeDEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+          <children xmi:type="notation:DecorationNode" xmi:id="_0BbjoieFEfCDFeDxjj7ieA" type="NameLabel">
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_0BbjpCeFEfCDFeDxjj7ieA" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_0BbjpSeFEfCDFeDxjj7ieA" type="Name"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_0BbjoyeFEfCDFeDxjj7ieA" y="-186"/>
+          </children>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_0BbjoSeFEfCDFeDxjj7ieA" points="[2, -30, -20, 273]$[14, -291, -8, 12]"/>
+        </edges>
+        <edges xmi:type="umlnotation:UMLConnector" xmi:id="_3v29MSeFEfCDFeDxjj7ieA" element="_3v29MCeFEfCDFeDxjj7ieA" source="_WrFKICeEEfCDFeDxjj7ieA" target="_Ih0l4CeDEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+          <children xmi:type="notation:DecorationNode" xmi:id="_3v29MyeFEfCDFeDxjj7ieA" type="NameLabel">
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_3v29NSeFEfCDFeDxjj7ieA" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_3v29NieFEfCDFeDxjj7ieA" type="Name"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_3v29NCeFEfCDFeDxjj7ieA" y="-186"/>
+          </children>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_3v29MieFEfCDFeDxjj7ieA" points="[-5, -18, -3, 278]$[-5, -284, -3, 12]"/>
+        </edges>
+        <edges xmi:type="umlnotation:UMLConnector" xmi:id="_9cqH8CeFEfCDFeDxjj7ieA" element="_9chlECeFEfCDFeDxjj7ieA" source="_XAjD0CeEEfCDFeDxjj7ieA" target="_HgBxsCeDEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+          <children xmi:type="notation:DecorationNode" xmi:id="_9cqH8ieFEfCDFeDxjj7ieA" type="NameLabel">
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_9cqH9CeFEfCDFeDxjj7ieA" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_9cqH9SeFEfCDFeDxjj7ieA" type="Name"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_9cqH8yeFEfCDFeDxjj7ieA" y="-186"/>
+          </children>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_9cqH8SeFEfCDFeDxjj7ieA" points="[-2, -25, 26, 278]$[-26, -291, 2, 12]"/>
+        </edges>
+      </contents>
+      <contents xmi:type="umlnotation:UMLDiagram" xmi:id="__TKZ4ChyEfCZouneudIF1A" type="Component" name="Diagramme de composants de cu rechercher des biens">
+        <children xmi:type="umlnotation:UMLComponent" xmi:id="_Ee0mcChzEfCZouneudIF1A" element="_2dFjMCeEEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_Ee0mcShzEfCZouneudIF1A" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_Ee0mcihzEfCZouneudIF1A" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ee0mcyhzEfCZouneudIF1A" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ee0mdChzEfCZouneudIF1A" type="Kind"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ee0mdShzEfCZouneudIF1A" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ee0mdihzEfCZouneudIF1A" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_Ee0mdyhzEfCZouneudIF1A" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_Ee0meChzEfCZouneudIF1A" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_Ee0meShzEfCZouneudIF1A" visible="false" type="RealizationListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_Ee0meihzEfCZouneudIF1A" type="RequiredInterfaceListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_Ee0meyhzEfCZouneudIF1A" type="ProvidedInterfaceListCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_Ee0mfChzEfCZouneudIF1A" visible="false" type="StructureCompartment"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Ee0mfShzEfCZouneudIF1A" x="18876" y="7524"/>
+        </children>
+        <children xmi:type="umlnotation:UMLComponent" xmi:id="_Ee9wYChzEfCZouneudIF1A" element="_JcBZwCeCEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_Ee9wYShzEfCZouneudIF1A" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_Ee9wYihzEfCZouneudIF1A" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ee9wYyhzEfCZouneudIF1A" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ee9wZChzEfCZouneudIF1A" type="Kind"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ee9wZShzEfCZouneudIF1A" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ee9wZihzEfCZouneudIF1A" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_Ee9wZyhzEfCZouneudIF1A" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_Ee9waChzEfCZouneudIF1A" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_Ee9waShzEfCZouneudIF1A" visible="false" type="RealizationListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_Ee9waihzEfCZouneudIF1A" type="RequiredInterfaceListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_Ee9wayhzEfCZouneudIF1A" type="ProvidedInterfaceListCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_Ee9wbChzEfCZouneudIF1A" visible="false" type="StructureCompartment"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Ee9wbShzEfCZouneudIF1A" x="12408" y="10560"/>
+        </children>
+        <children xmi:type="umlnotation:UMLComponent" xmi:id="_Ee9wbihzEfCZouneudIF1A" element="_5buJcCeCEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_Ee9wbyhzEfCZouneudIF1A" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_Ee9wcChzEfCZouneudIF1A" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ee9wcShzEfCZouneudIF1A" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ee9wcihzEfCZouneudIF1A" type="Kind"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ee9wcyhzEfCZouneudIF1A" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ee9wdChzEfCZouneudIF1A" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_Ee9wdShzEfCZouneudIF1A" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_Ee9wdihzEfCZouneudIF1A" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_Ee9wdyhzEfCZouneudIF1A" visible="false" type="RealizationListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_Ee9weChzEfCZouneudIF1A" type="RequiredInterfaceListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_Ee9weShzEfCZouneudIF1A" type="ProvidedInterfaceListCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_Ee9weihzEfCZouneudIF1A" visible="false" type="StructureCompartment"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Ee9weyhzEfCZouneudIF1A" x="4488" y="10692"/>
+        </children>
+        <children xmi:type="umlnotation:UMLComponent" xmi:id="_Ee9wfChzEfCZouneudIF1A" element="_9v_QcCeBEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_Ee9wfShzEfCZouneudIF1A" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_Ee9wfihzEfCZouneudIF1A" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ee9wfyhzEfCZouneudIF1A" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ee9wgChzEfCZouneudIF1A" type="Kind"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ee9wgShzEfCZouneudIF1A" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_Ee9wgihzEfCZouneudIF1A" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_Ee9wgyhzEfCZouneudIF1A" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_Ee9whChzEfCZouneudIF1A" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_Ee9whShzEfCZouneudIF1A" visible="false" type="RealizationListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_Ee9whihzEfCZouneudIF1A" type="RequiredInterfaceListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_Ee9whyhzEfCZouneudIF1A" type="ProvidedInterfaceListCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_Ee9wiChzEfCZouneudIF1A" visible="false" type="StructureCompartment"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Ee9wiShzEfCZouneudIF1A" x="792" y="5412"/>
+        </children>
+        <children xmi:type="umlnotation:UMLComponent" xmi:id="_EfHhYChzEfCZouneudIF1A" element="_7EU7cCeBEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_EfHhYShzEfCZouneudIF1A" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_EfHhYihzEfCZouneudIF1A" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfHhYyhzEfCZouneudIF1A" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfHhZChzEfCZouneudIF1A" type="Kind"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfHhZShzEfCZouneudIF1A" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfHhZihzEfCZouneudIF1A" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_EfHhZyhzEfCZouneudIF1A" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_EfHhaChzEfCZouneudIF1A" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_EfHhaShzEfCZouneudIF1A" visible="false" type="RealizationListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_EfHhaihzEfCZouneudIF1A" type="RequiredInterfaceListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_EfHhayhzEfCZouneudIF1A" type="ProvidedInterfaceListCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_EfHhbChzEfCZouneudIF1A" visible="false" type="StructureCompartment"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EfHhbShzEfCZouneudIF1A" x="6732" y="528"/>
+        </children>
+        <children xmi:type="umlnotation:UMLComponent" xmi:id="_EfHhbihzEfCZouneudIF1A" element="_R-rXUCeCEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_EfHhbyhzEfCZouneudIF1A" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_EfHhcChzEfCZouneudIF1A" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfHhcShzEfCZouneudIF1A" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfHhcihzEfCZouneudIF1A" type="Kind"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfHhcyhzEfCZouneudIF1A" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfHhdChzEfCZouneudIF1A" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_EfHhdShzEfCZouneudIF1A" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_EfHhdihzEfCZouneudIF1A" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_EfHhdyhzEfCZouneudIF1A" visible="false" type="RealizationListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_EfHheChzEfCZouneudIF1A" type="RequiredInterfaceListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_EfHheShzEfCZouneudIF1A" type="ProvidedInterfaceListCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_EfHheihzEfCZouneudIF1A" visible="false" type="StructureCompartment"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EfHheyhzEfCZouneudIF1A" x="9768" y="5016"/>
+        </children>
+        <children xmi:type="umlnotation:UMLComponent" xmi:id="_EfHhfChzEfCZouneudIF1A" element="_v5e-MCeCEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_EfHhfShzEfCZouneudIF1A" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_EfHhfihzEfCZouneudIF1A" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfHhfyhzEfCZouneudIF1A" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfHhgChzEfCZouneudIF1A" type="Kind"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfHhgShzEfCZouneudIF1A" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfHhgihzEfCZouneudIF1A" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_EfHhgyhzEfCZouneudIF1A" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_EfHhhChzEfCZouneudIF1A" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_EfHhhShzEfCZouneudIF1A" visible="false" type="RealizationListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_EfHhhihzEfCZouneudIF1A" type="RequiredInterfaceListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_EfHhhyhzEfCZouneudIF1A" type="ProvidedInterfaceListCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_EfHhiChzEfCZouneudIF1A" visible="false" type="StructureCompartment"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EfHhiShzEfCZouneudIF1A" x="12936" y="528"/>
+        </children>
+        <children xmi:type="umlnotation:UMLComponent" xmi:id="_EfHhiihzEfCZouneudIF1A" element="_sSVRUCeCEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+          <children xmi:type="notation:DecorationNode" xmi:id="_EfHhiyhzEfCZouneudIF1A" type="ImageCompartment">
+            <layoutConstraint xmi:type="notation:Size" xmi:id="_EfHhjChzEfCZouneudIF1A" width="1320" height="1320"/>
+          </children>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfHhjShzEfCZouneudIF1A" type="Stereotype"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfHhjihzEfCZouneudIF1A" type="Kind"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfHhjyhzEfCZouneudIF1A" type="Name"/>
+          <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfHhkChzEfCZouneudIF1A" type="Parent"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_EfHhkShzEfCZouneudIF1A" visible="false" type="AttributeCompartment"/>
+          <children xmi:type="notation:SemanticListCompartment" xmi:id="_EfHhkihzEfCZouneudIF1A" visible="false" type="OperationCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_EfHhkyhzEfCZouneudIF1A" visible="false" type="RealizationListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_EfHhlChzEfCZouneudIF1A" type="RequiredInterfaceListCompartment"/>
+          <children xmi:type="notation:ListCompartment" xmi:id="_EfHhlShzEfCZouneudIF1A" type="ProvidedInterfaceListCompartment"/>
+          <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_EfHhlihzEfCZouneudIF1A" visible="false" type="StructureCompartment"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EfHhlyhzEfCZouneudIF1A" x="17424" y="4620"/>
+        </children>
+        <element xsi:nil="true"/>
+        <edges xmi:type="umlnotation:UMLConnector" xmi:id="_EfRSYChzEfCZouneudIF1A" element="_nLtY8CeGEfCDFeDxjj7ieA" source="_EfHhYChzEfCZouneudIF1A" target="_EfHhbihzEfCZouneudIF1A" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+          <children xmi:type="notation:DecorationNode" xmi:id="_EfRSYShzEfCZouneudIF1A" type="KindLabel">
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfRSYihzEfCZouneudIF1A" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfRSYyhzEfCZouneudIF1A" type="Kind"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfRSZChzEfCZouneudIF1A" type="Name"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EfRSZShzEfCZouneudIF1A" y="-186"/>
+          </children>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_EfRSZihzEfCZouneudIF1A" points="[25, 30, -74, -98]$[160, 133, 61, 5]"/>
+        </edges>
+        <edges xmi:type="umlnotation:UMLConnector" xmi:id="_EfRSZyhzEfCZouneudIF1A" element="_nq094CeGEfCDFeDxjj7ieA" source="_Ee9wfChzEfCZouneudIF1A" target="_EfHhbihzEfCZouneudIF1A" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+          <children xmi:type="notation:DecorationNode" xmi:id="_EfRSaChzEfCZouneudIF1A" type="KindLabel">
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfRSaShzEfCZouneudIF1A" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfRSaihzEfCZouneudIF1A" type="Kind"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfRSayhzEfCZouneudIF1A" type="Name"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EfRSbChzEfCZouneudIF1A" y="-186"/>
+          </children>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_EfRSbShzEfCZouneudIF1A" points="[63, -4, -239, 10]$[363, -21, 61, -7]"/>
+        </edges>
+        <edges xmi:type="umlnotation:UMLConnector" xmi:id="_EfRSbihzEfCZouneudIF1A" element="_ptYrgCeGEfCDFeDxjj7ieA" source="_EfHhbihzEfCZouneudIF1A" target="_Ee9wYChzEfCZouneudIF1A" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+          <children xmi:type="notation:DecorationNode" xmi:id="_EfRSbyhzEfCZouneudIF1A" type="KindLabel">
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfRScChzEfCZouneudIF1A" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfRScShzEfCZouneudIF1A" type="Kind"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfRScihzEfCZouneudIF1A" type="Name"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EfRScyhzEfCZouneudIF1A" y="-186"/>
+          </children>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_EfRSdChzEfCZouneudIF1A" points="[18, 30, -78, -139]$[94, 139, -2, -30]"/>
+        </edges>
+        <edges xmi:type="umlnotation:UMLConnector" xmi:id="_EfRSdShzEfCZouneudIF1A" element="_qPM_ICeGEfCDFeDxjj7ieA" source="_Ee9wYChzEfCZouneudIF1A" target="_Ee0mcChzEfCZouneudIF1A" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+          <children xmi:type="notation:DecorationNode" xmi:id="_EfRSdihzEfCZouneudIF1A" type="KindLabel">
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfRSdyhzEfCZouneudIF1A" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfRSeChzEfCZouneudIF1A" type="Kind"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfRSeShzEfCZouneudIF1A" type="Name"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EfRSeihzEfCZouneudIF1A" y="-186"/>
+          </children>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_EfRSeyhzEfCZouneudIF1A" points="[50, -30, -98, 55]$[147, -115, -1, -30]"/>
+        </edges>
+        <edges xmi:type="umlnotation:UMLConnector" xmi:id="_EfRSfChzEfCZouneudIF1A" element="_tep9sCeGEfCDFeDxjj7ieA" source="_EfHhbihzEfCZouneudIF1A" target="_EfHhfChzEfCZouneudIF1A" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+          <children xmi:type="notation:DecorationNode" xmi:id="_EfRSfShzEfCZouneudIF1A" type="KindLabel">
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfRSfihzEfCZouneudIF1A" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfRSfyhzEfCZouneudIF1A" type="Kind"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfRSgChzEfCZouneudIF1A" type="Name"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EfRSgShzEfCZouneudIF1A" y="-186"/>
+          </children>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_EfRSgihzEfCZouneudIF1A" points="[21, -31, -82, 99]$[34, -132, -69, -2]"/>
+        </edges>
+        <edges xmi:type="umlnotation:UMLConnector" xmi:id="_EfacUChzEfCZouneudIF1A" element="_uyBqECeGEfCDFeDxjj7ieA" source="_EfHhbihzEfCZouneudIF1A" target="_EfHhiihzEfCZouneudIF1A" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+          <children xmi:type="notation:DecorationNode" xmi:id="_EfacUShzEfCZouneudIF1A" type="KindLabel">
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfacUihzEfCZouneudIF1A" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfacUyhzEfCZouneudIF1A" type="Kind"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfacVChzEfCZouneudIF1A" type="Name"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EfacVShzEfCZouneudIF1A" y="-186"/>
+          </children>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_EfacVihzEfCZouneudIF1A" points="[61, -15, -174, 20]$[193, -66, -42, -31]"/>
+        </edges>
+        <edges xmi:type="umlnotation:UMLConnector" xmi:id="_EfacVyhzEfCZouneudIF1A" element="_vgRQICeGEfCDFeDxjj7ieA" source="_EfHhbihzEfCZouneudIF1A" target="_Ee9wbihzEfCZouneudIF1A" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+          <children xmi:type="notation:DecorationNode" xmi:id="_EfacWChzEfCZouneudIF1A" type="KindLabel">
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfacWShzEfCZouneudIF1A" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfacWihzEfCZouneudIF1A" type="Kind"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_EfacWyhzEfCZouneudIF1A" type="Name"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EfacXChzEfCZouneudIF1A" y="-186"/>
+          </children>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_EfacXShzEfCZouneudIF1A" points="[-29, 30, 142, -119]$[-98, 119, 73, -30]"/>
+        </edges>
+      </contents>
+    </eAnnotations>
+    <packageImport xmi:id="_FZIeBCeAEfCDFeDxjj7ieA">
+      <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+    </packageImport>
+    <packagedElement xmi:type="uml:Component" xmi:id="_7EU7cCeBEfCDFeDxjj7ieA" name="IUpaged'accueil.java" clientDependency="_9chlECeFEfCDFeDxjj7ieA _nLtY8CeGEfCDFeDxjj7ieA">
+      <realization xmi:id="_9chlECeFEfCDFeDxjj7ieA" client="_7EU7cCeBEfCDFeDxjj7ieA">
+        <supplier xmi:type="uml:Class" href="MC.emx#_RrDZUCbVEfC-xsWkQ3D2wQ?MC/IUpaged'accueil?"/>
+        <realizingClassifier xmi:type="uml:Class" href="MC.emx#_RrDZUCbVEfC-xsWkQ3D2wQ?MC/IUpaged'accueil?"/>
+      </realization>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_9v_QcCeBEfCDFeDxjj7ieA" name="IUrecherche.java" clientDependency="_3v29MCeFEfCDFeDxjj7ieA _nq094CeGEfCDFeDxjj7ieA">
+      <realization xmi:id="_3v29MCeFEfCDFeDxjj7ieA" client="_9v_QcCeBEfCDFeDxjj7ieA">
+        <supplier xmi:type="uml:Class" href="MC.emx#_j5Z5wCbNEfC-xsWkQ3D2wQ?MC/IUrecherche?"/>
+        <realizingClassifier xmi:type="uml:Class" href="MC.emx#_j5Z5wCbNEfC-xsWkQ3D2wQ?MC/IUrecherche?"/>
+      </realization>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_JcBZwCeCEfCDFeDxjj7ieA" name="resultat.java" clientDependency="_jx6oECeFEfCDFeDxjj7ieA _qPM_ICeGEfCDFeDxjj7ieA">
+      <realization xmi:id="_jx6oECeFEfCDFeDxjj7ieA" client="_JcBZwCeCEfCDFeDxjj7ieA">
+        <supplier xmi:type="uml:Class" href="MC.emx#_oclTkCbZEfC-xsWkQ3D2wQ?MC/Resultat?"/>
+        <realizingClassifier xmi:type="uml:Class" href="MC.emx#_oclTkCbZEfC-xsWkQ3D2wQ?MC/Resultat?"/>
+      </realization>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_R-rXUCeCEfCDFeDxjj7ieA" name="controlleur.java" clientDependency="_x6aMwCeFEfCDFeDxjj7ieA _ptYrgCeGEfCDFeDxjj7ieA _tep9sCeGEfCDFeDxjj7ieA _uyBqECeGEfCDFeDxjj7ieA _vgRQICeGEfCDFeDxjj7ieA">
+      <realization xmi:id="_x6aMwCeFEfCDFeDxjj7ieA" client="_R-rXUCeCEfCDFeDxjj7ieA">
+        <supplier xmi:type="uml:Class" href="MC.emx#_nCbgMCbNEfC-xsWkQ3D2wQ?MC/controlleur?"/>
+        <realizingClassifier xmi:type="uml:Class" href="MC.emx#_nCbgMCbNEfC-xsWkQ3D2wQ?MC/controlleur?"/>
+      </realization>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_sSVRUCeCEfCDFeDxjj7ieA" name="Basebienimmo.java" clientDependency="_sYDXcCeFEfCDFeDxjj7ieA">
+      <realization xmi:id="_sYDXcCeFEfCDFeDxjj7ieA" client="_sSVRUCeCEfCDFeDxjj7ieA">
+        <supplier xmi:type="uml:Class" href="MC.emx#_psMXwCbNEfC-xsWkQ3D2wQ?MC/Basebiensimmo?"/>
+        <realizingClassifier xmi:type="uml:Class" href="MC.emx#_psMXwCbNEfC-xsWkQ3D2wQ?MC/Basebiensimmo?"/>
+      </realization>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_v5e-MCeCEfCDFeDxjj7ieA" name="BaseBienimmo.sql" clientDependency="_ukn8sCeFEfCDFeDxjj7ieA">
+      <packagedElement xmi:type="uml:Component" xmi:id="_wQcFoCeCEfCDFeDxjj7ieA" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_wi7j0CeCEfCDFeDxjj7ieA" name="Copy_1_Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_xc7G4CeCEfCDFeDxjj7ieA" name="Copy_2_Component1"/>
+      <realization xmi:id="_ukn8sCeFEfCDFeDxjj7ieA" client="_v5e-MCeCEfCDFeDxjj7ieA">
+        <supplier xmi:type="uml:Class" href="MC.emx#_psMXwCbNEfC-xsWkQ3D2wQ?MC/Basebiensimmo?"/>
+        <realizingClassifier xmi:type="uml:Class" href="MC.emx#_psMXwCbNEfC-xsWkQ3D2wQ?MC/Basebiensimmo?"/>
+      </realization>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_5buJcCeCEfCDFeDxjj7ieA" name="Moteurderecherche.java" clientDependency="_0BXSMCeFEfCDFeDxjj7ieA">
+      <realization xmi:id="_0BXSMCeFEfCDFeDxjj7ieA" client="_5buJcCeCEfCDFeDxjj7ieA">
+        <supplier xmi:type="uml:Class" href="MC.emx#_L4WykCcwEfCU6IGeBV9U7Q?MC/MoteurRecherche?"/>
+        <realizingClassifier xmi:type="uml:Class" href="MC.emx#_L4WykCcwEfCU6IGeBV9U7Q?MC/MoteurRecherche?"/>
+      </realization>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_2dFjMCeEEfCDFeDxjj7ieA" name="resultat.sql" clientDependency="_iu-kYCeFEfCDFeDxjj7ieA">
+      <eAnnotations xmi:id="_N0vJoCeGEfCDFeDxjj7ieA" source="uml2.diagrams">
+        <contents xmi:type="umlnotation:UMLDiagram" xmi:id="_N0vJoSeGEfCDFeDxjj7ieA" type="Component" name="diagramme de composants de cu rechercher des biens">
+          <children xmi:type="umlnotation:UMLComponent" xmi:id="_ezo6wCeGEfCDFeDxjj7ieA" element="_2dFjMCeEEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+            <children xmi:type="notation:DecorationNode" xmi:id="_ezo6wieGEfCDFeDxjj7ieA" type="ImageCompartment">
+              <layoutConstraint xmi:type="notation:Size" xmi:id="_ezo6wyeGEfCDFeDxjj7ieA" width="1320" height="1320"/>
+            </children>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_ezyrwCeGEfCDFeDxjj7ieA" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_ezyrwSeGEfCDFeDxjj7ieA" type="Kind"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_ezyrwieGEfCDFeDxjj7ieA" type="Name"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_ezyrwyeGEfCDFeDxjj7ieA" type="Parent"/>
+            <children xmi:type="notation:SemanticListCompartment" xmi:id="_ezyrxCeGEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+            <children xmi:type="notation:SemanticListCompartment" xmi:id="_ezyrxSeGEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_ezyrxieGEfCDFeDxjj7ieA" visible="false" type="RealizationListCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_ezyrxyeGEfCDFeDxjj7ieA" type="RequiredInterfaceListCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_ezyryCeGEfCDFeDxjj7ieA" type="ProvidedInterfaceListCompartment"/>
+            <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_ezyrySeGEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ezo6wSeGEfCDFeDxjj7ieA" x="18612" y="7260"/>
+          </children>
+          <children xmi:type="umlnotation:UMLComponent" xmi:id="_fK_DwCeGEfCDFeDxjj7ieA" element="_JcBZwCeCEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+            <children xmi:type="notation:DecorationNode" xmi:id="_fK_DwieGEfCDFeDxjj7ieA" type="ImageCompartment">
+              <layoutConstraint xmi:type="notation:Size" xmi:id="_fK_DwyeGEfCDFeDxjj7ieA" width="1320" height="1320"/>
+            </children>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_fK_DxCeGEfCDFeDxjj7ieA" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_fK_DxSeGEfCDFeDxjj7ieA" type="Kind"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_fK_DxieGEfCDFeDxjj7ieA" type="Name"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_fK_DxyeGEfCDFeDxjj7ieA" type="Parent"/>
+            <children xmi:type="notation:SemanticListCompartment" xmi:id="_fK_DyCeGEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+            <children xmi:type="notation:SemanticListCompartment" xmi:id="_fK_DySeGEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_fK_DyieGEfCDFeDxjj7ieA" visible="false" type="RealizationListCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_fK_DyyeGEfCDFeDxjj7ieA" type="RequiredInterfaceListCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_fK_DzCeGEfCDFeDxjj7ieA" type="ProvidedInterfaceListCompartment"/>
+            <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_fK_DzSeGEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fK_DwSeGEfCDFeDxjj7ieA" x="12144" y="10296"/>
+          </children>
+          <children xmi:type="umlnotation:UMLComponent" xmi:id="_fz2akCeGEfCDFeDxjj7ieA" element="_5buJcCeCEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+            <children xmi:type="notation:DecorationNode" xmi:id="_fz2akieGEfCDFeDxjj7ieA" type="ImageCompartment">
+              <layoutConstraint xmi:type="notation:Size" xmi:id="_fz2akyeGEfCDFeDxjj7ieA" width="1320" height="1320"/>
+            </children>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_fz2alCeGEfCDFeDxjj7ieA" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_fz2alSeGEfCDFeDxjj7ieA" type="Kind"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_fz2alieGEfCDFeDxjj7ieA" type="Name"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_fz2alyeGEfCDFeDxjj7ieA" type="Parent"/>
+            <children xmi:type="notation:SemanticListCompartment" xmi:id="_fz2amCeGEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+            <children xmi:type="notation:SemanticListCompartment" xmi:id="_fz2amSeGEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_fz2amieGEfCDFeDxjj7ieA" visible="false" type="RealizationListCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_fz2amyeGEfCDFeDxjj7ieA" type="RequiredInterfaceListCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_fz2anCeGEfCDFeDxjj7ieA" type="ProvidedInterfaceListCompartment"/>
+            <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_fz2anSeGEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fz2akSeGEfCDFeDxjj7ieA" x="4224" y="10428"/>
+          </children>
+          <children xmi:type="umlnotation:UMLComponent" xmi:id="_gHAnICeGEfCDFeDxjj7ieA" element="_9v_QcCeBEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+            <children xmi:type="notation:DecorationNode" xmi:id="_gHAnIieGEfCDFeDxjj7ieA" type="ImageCompartment">
+              <layoutConstraint xmi:type="notation:Size" xmi:id="_gHAnIyeGEfCDFeDxjj7ieA" width="1320" height="1320"/>
+            </children>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_gHAnJCeGEfCDFeDxjj7ieA" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_gHAnJSeGEfCDFeDxjj7ieA" type="Kind"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_gHAnJieGEfCDFeDxjj7ieA" type="Name"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_gHAnJyeGEfCDFeDxjj7ieA" type="Parent"/>
+            <children xmi:type="notation:SemanticListCompartment" xmi:id="_gHAnKCeGEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+            <children xmi:type="notation:SemanticListCompartment" xmi:id="_gHKYICeGEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_gHKYISeGEfCDFeDxjj7ieA" visible="false" type="RealizationListCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_gHKYIieGEfCDFeDxjj7ieA" type="RequiredInterfaceListCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_gHKYIyeGEfCDFeDxjj7ieA" type="ProvidedInterfaceListCompartment"/>
+            <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_gHKYJCeGEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gHAnISeGEfCDFeDxjj7ieA" x="528" y="5148"/>
+          </children>
+          <children xmi:type="umlnotation:UMLComponent" xmi:id="_gWa8ICeGEfCDFeDxjj7ieA" element="_7EU7cCeBEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+            <children xmi:type="notation:DecorationNode" xmi:id="_gWa8IieGEfCDFeDxjj7ieA" type="ImageCompartment">
+              <layoutConstraint xmi:type="notation:Size" xmi:id="_gWa8IyeGEfCDFeDxjj7ieA" width="1320" height="1320"/>
+            </children>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_gWa8JCeGEfCDFeDxjj7ieA" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_gWa8JSeGEfCDFeDxjj7ieA" type="Kind"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_gWa8JieGEfCDFeDxjj7ieA" type="Name"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_gWa8JyeGEfCDFeDxjj7ieA" type="Parent"/>
+            <children xmi:type="notation:SemanticListCompartment" xmi:id="_gWa8KCeGEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+            <children xmi:type="notation:SemanticListCompartment" xmi:id="_gWa8KSeGEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_gWa8KieGEfCDFeDxjj7ieA" visible="false" type="RealizationListCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_gWa8KyeGEfCDFeDxjj7ieA" type="RequiredInterfaceListCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_gWa8LCeGEfCDFeDxjj7ieA" type="ProvidedInterfaceListCompartment"/>
+            <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_gWa8LSeGEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gWa8ISeGEfCDFeDxjj7ieA" x="6468" y="264"/>
+          </children>
+          <children xmi:type="umlnotation:UMLComponent" xmi:id="_gnUe4CeGEfCDFeDxjj7ieA" element="_R-rXUCeCEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+            <children xmi:type="notation:DecorationNode" xmi:id="_gnUe4ieGEfCDFeDxjj7ieA" type="ImageCompartment">
+              <layoutConstraint xmi:type="notation:Size" xmi:id="_gnUe4yeGEfCDFeDxjj7ieA" width="1320" height="1320"/>
+            </children>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_gnUe5CeGEfCDFeDxjj7ieA" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_gnUe5SeGEfCDFeDxjj7ieA" type="Kind"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_gnUe5ieGEfCDFeDxjj7ieA" type="Name"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_gnUe5yeGEfCDFeDxjj7ieA" type="Parent"/>
+            <children xmi:type="notation:SemanticListCompartment" xmi:id="_gnUe6CeGEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+            <children xmi:type="notation:SemanticListCompartment" xmi:id="_gnUe6SeGEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_gnUe6ieGEfCDFeDxjj7ieA" visible="false" type="RealizationListCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_gnUe6yeGEfCDFeDxjj7ieA" type="RequiredInterfaceListCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_gnUe7CeGEfCDFeDxjj7ieA" type="ProvidedInterfaceListCompartment"/>
+            <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_gnUe7SeGEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gnUe4SeGEfCDFeDxjj7ieA" x="9504" y="4752"/>
+          </children>
+          <children xmi:type="umlnotation:UMLComponent" xmi:id="_g3fB0CeGEfCDFeDxjj7ieA" element="_v5e-MCeCEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+            <children xmi:type="notation:DecorationNode" xmi:id="_g3fB0ieGEfCDFeDxjj7ieA" type="ImageCompartment">
+              <layoutConstraint xmi:type="notation:Size" xmi:id="_g3fB0yeGEfCDFeDxjj7ieA" width="1320" height="1320"/>
+            </children>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_g3fB1CeGEfCDFeDxjj7ieA" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_g3fB1SeGEfCDFeDxjj7ieA" type="Kind"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_g3fB1ieGEfCDFeDxjj7ieA" type="Name"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_g3fB1yeGEfCDFeDxjj7ieA" type="Parent"/>
+            <children xmi:type="notation:SemanticListCompartment" xmi:id="_g3fB2CeGEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+            <children xmi:type="notation:SemanticListCompartment" xmi:id="_g3fB2SeGEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_g3fB2ieGEfCDFeDxjj7ieA" visible="false" type="RealizationListCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_g3fB2yeGEfCDFeDxjj7ieA" type="RequiredInterfaceListCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_g3fB3CeGEfCDFeDxjj7ieA" type="ProvidedInterfaceListCompartment"/>
+            <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_g3fB3SeGEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_g3fB0SeGEfCDFeDxjj7ieA" x="12672" y="264"/>
+          </children>
+          <children xmi:type="umlnotation:UMLComponent" xmi:id="_hGbcwCeGEfCDFeDxjj7ieA" element="_sSVRUCeCEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" transparency="0" lineColor="14263149" lineWidth="1" showStereotype="Label">
+            <children xmi:type="notation:DecorationNode" xmi:id="_hGbcwieGEfCDFeDxjj7ieA" type="ImageCompartment">
+              <layoutConstraint xmi:type="notation:Size" xmi:id="_hGbcwyeGEfCDFeDxjj7ieA" width="1320" height="1320"/>
+            </children>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_hGbcxCeGEfCDFeDxjj7ieA" type="Stereotype"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_hGbcxSeGEfCDFeDxjj7ieA" type="Kind"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_hGbcxieGEfCDFeDxjj7ieA" type="Name"/>
+            <children xmi:type="notation:BasicDecorationNode" xmi:id="_hGbcxyeGEfCDFeDxjj7ieA" type="Parent"/>
+            <children xmi:type="notation:SemanticListCompartment" xmi:id="_hGbcyCeGEfCDFeDxjj7ieA" visible="false" type="AttributeCompartment"/>
+            <children xmi:type="notation:SemanticListCompartment" xmi:id="_hGcq4CeGEfCDFeDxjj7ieA" visible="false" type="OperationCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_hGcq4SeGEfCDFeDxjj7ieA" visible="false" type="RealizationListCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_hGcq4ieGEfCDFeDxjj7ieA" type="RequiredInterfaceListCompartment"/>
+            <children xmi:type="notation:ListCompartment" xmi:id="_hGcq4yeGEfCDFeDxjj7ieA" type="ProvidedInterfaceListCompartment"/>
+            <children xmi:type="umlnotation:UMLShapeCompartment" xmi:id="_hGcq5CeGEfCDFeDxjj7ieA" visible="false" type="StructureCompartment"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hGbcwSeGEfCDFeDxjj7ieA" x="17160" y="4356"/>
+          </children>
+          <element xsi:nil="true"/>
+          <edges xmi:type="umlnotation:UMLConnector" xmi:id="_nL2i4CeGEfCDFeDxjj7ieA" element="_nLtY8CeGEfCDFeDxjj7ieA" source="_gWa8ICeGEfCDFeDxjj7ieA" target="_gnUe4CeGEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+            <children xmi:type="notation:DecorationNode" xmi:id="_nL2i4ieGEfCDFeDxjj7ieA" type="KindLabel">
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_nL2i5CeGEfCDFeDxjj7ieA" type="Stereotype"/>
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_nL2i5ieGEfCDFeDxjj7ieA" type="Kind"/>
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_nL2i5SeGEfCDFeDxjj7ieA" type="Name"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_nL2i4yeGEfCDFeDxjj7ieA" y="-186"/>
+            </children>
+            <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_nL2i4SeGEfCDFeDxjj7ieA" points="[25, 30, -74, -98]$[160, 133, 61, 5]"/>
+          </edges>
+          <edges xmi:type="umlnotation:UMLConnector" xmi:id="_nrIf4CeGEfCDFeDxjj7ieA" element="_nq094CeGEfCDFeDxjj7ieA" source="_gHAnICeGEfCDFeDxjj7ieA" target="_gnUe4CeGEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+            <children xmi:type="notation:DecorationNode" xmi:id="_nrIf4ieGEfCDFeDxjj7ieA" type="KindLabel">
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_nrIf5CeGEfCDFeDxjj7ieA" type="Stereotype"/>
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_nrIf5ieGEfCDFeDxjj7ieA" type="Kind"/>
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_nrIf5SeGEfCDFeDxjj7ieA" type="Name"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_nrIf4yeGEfCDFeDxjj7ieA" y="-186"/>
+            </children>
+            <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_nrIf4SeGEfCDFeDxjj7ieA" points="[63, -4, -239, 10]$[363, -21, 61, -7]"/>
+          </edges>
+          <edges xmi:type="umlnotation:UMLConnector" xmi:id="_ptYrgSeGEfCDFeDxjj7ieA" element="_ptYrgCeGEfCDFeDxjj7ieA" source="_gnUe4CeGEfCDFeDxjj7ieA" target="_fK_DwCeGEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+            <children xmi:type="notation:DecorationNode" xmi:id="_ptYrgyeGEfCDFeDxjj7ieA" type="KindLabel">
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_ptYrhSeGEfCDFeDxjj7ieA" type="Stereotype"/>
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_ptYrhyeGEfCDFeDxjj7ieA" type="Kind"/>
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_ptYrhieGEfCDFeDxjj7ieA" type="Name"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ptYrhCeGEfCDFeDxjj7ieA" y="-186"/>
+            </children>
+            <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ptYrgieGEfCDFeDxjj7ieA" points="[18, 30, -78, -139]$[94, 139, -2, -30]"/>
+          </edges>
+          <edges xmi:type="umlnotation:UMLConnector" xmi:id="_qPM_ISeGEfCDFeDxjj7ieA" element="_qPM_ICeGEfCDFeDxjj7ieA" source="_fK_DwCeGEfCDFeDxjj7ieA" target="_ezo6wCeGEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+            <children xmi:type="notation:DecorationNode" xmi:id="_qPM_IyeGEfCDFeDxjj7ieA" type="KindLabel">
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_qPM_JSeGEfCDFeDxjj7ieA" type="Stereotype"/>
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_qPM_JyeGEfCDFeDxjj7ieA" type="Kind"/>
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_qPM_JieGEfCDFeDxjj7ieA" type="Name"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qPM_JCeGEfCDFeDxjj7ieA" y="-186"/>
+            </children>
+            <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_qPM_IieGEfCDFeDxjj7ieA" points="[50, -30, -98, 55]$[147, -115, -1, -30]"/>
+          </edges>
+          <edges xmi:type="umlnotation:UMLConnector" xmi:id="_tep9sSeGEfCDFeDxjj7ieA" element="_tep9sCeGEfCDFeDxjj7ieA" source="_gnUe4CeGEfCDFeDxjj7ieA" target="_g3fB0CeGEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+            <children xmi:type="notation:DecorationNode" xmi:id="_tep9syeGEfCDFeDxjj7ieA" type="KindLabel">
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_tep9tSeGEfCDFeDxjj7ieA" type="Stereotype"/>
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_tep9tyeGEfCDFeDxjj7ieA" type="Kind"/>
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_tep9tieGEfCDFeDxjj7ieA" type="Name"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tep9tCeGEfCDFeDxjj7ieA" y="-186"/>
+            </children>
+            <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_tep9sieGEfCDFeDxjj7ieA" points="[21, -31, -82, 99]$[34, -132, -69, -2]"/>
+          </edges>
+          <edges xmi:type="umlnotation:UMLConnector" xmi:id="_uyBqESeGEfCDFeDxjj7ieA" element="_uyBqECeGEfCDFeDxjj7ieA" source="_gnUe4CeGEfCDFeDxjj7ieA" target="_hGbcwCeGEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+            <children xmi:type="notation:DecorationNode" xmi:id="_uyBqEyeGEfCDFeDxjj7ieA" type="KindLabel">
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_uyBqFSeGEfCDFeDxjj7ieA" type="Stereotype"/>
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_uyBqFyeGEfCDFeDxjj7ieA" type="Kind"/>
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_uyBqFieGEfCDFeDxjj7ieA" type="Name"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uyBqFCeGEfCDFeDxjj7ieA" y="-186"/>
+            </children>
+            <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uyBqEieGEfCDFeDxjj7ieA" points="[61, -15, -174, 20]$[193, -66, -42, -31]"/>
+          </edges>
+          <edges xmi:type="umlnotation:UMLConnector" xmi:id="_vgRQISeGEfCDFeDxjj7ieA" element="_vgRQICeGEfCDFeDxjj7ieA" source="_gnUe4CeGEfCDFeDxjj7ieA" target="_fz2akCeGEfCDFeDxjj7ieA" fontName="Segoe UI" fontHeight="14" roundedBendpointsRadius="4" routing="Rectilinear" lineColor="8421504" lineWidth="1" showStereotype="Text">
+            <children xmi:type="notation:DecorationNode" xmi:id="_vgRQIyeGEfCDFeDxjj7ieA" type="KindLabel">
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_vgRQJSeGEfCDFeDxjj7ieA" type="Stereotype"/>
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_vgRQJyeGEfCDFeDxjj7ieA" type="Kind"/>
+              <children xmi:type="notation:BasicDecorationNode" xmi:id="_vgRQJieGEfCDFeDxjj7ieA" type="Name"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_vgRQJCeGEfCDFeDxjj7ieA" y="-186"/>
+            </children>
+            <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_vgRQIieGEfCDFeDxjj7ieA" points="[-29, 30, 142, -119]$[-98, 119, 73, -30]"/>
+          </edges>
+        </contents>
+      </eAnnotations>
+      <realization xmi:id="_iu-kYCeFEfCDFeDxjj7ieA" client="_2dFjMCeEEfCDFeDxjj7ieA">
+        <supplier xmi:type="uml:Class" href="MC.emx#_oclTkCbZEfC-xsWkQ3D2wQ?MC/Resultat?"/>
+        <realizingClassifier xmi:type="uml:Class" href="MC.emx#_oclTkCbZEfC-xsWkQ3D2wQ?MC/Resultat?"/>
+      </realization>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_nLtY8CeGEfCDFeDxjj7ieA" supplier="_R-rXUCeCEfCDFeDxjj7ieA" client="_7EU7cCeBEfCDFeDxjj7ieA"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_nq094CeGEfCDFeDxjj7ieA" supplier="_R-rXUCeCEfCDFeDxjj7ieA" client="_9v_QcCeBEfCDFeDxjj7ieA"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_ptYrgCeGEfCDFeDxjj7ieA" supplier="_JcBZwCeCEfCDFeDxjj7ieA" client="_R-rXUCeCEfCDFeDxjj7ieA"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_qPM_ICeGEfCDFeDxjj7ieA" supplier="_2dFjMCeEEfCDFeDxjj7ieA" client="_JcBZwCeCEfCDFeDxjj7ieA"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_tep9sCeGEfCDFeDxjj7ieA" supplier="_v5e-MCeCEfCDFeDxjj7ieA" client="_R-rXUCeCEfCDFeDxjj7ieA"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_uyBqECeGEfCDFeDxjj7ieA" supplier="_sSVRUCeCEfCDFeDxjj7ieA" client="_R-rXUCeCEfCDFeDxjj7ieA"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_vgRQICeGEfCDFeDxjj7ieA" supplier="_5buJcCeCEfCDFeDxjj7ieA" client="_R-rXUCeCEfCDFeDxjj7ieA"/>
+    <profileApplication xmi:id="_FZIeBSeAEfCDFeDxjj7ieA">
+      <eAnnotations xmi:id="_FZIeBieAEfCDFeDxjj7ieA" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="pathmap://UML_PROFILES/Standard.profile.uml#_yzU58YinEdqtvbnfB2L_5w"/>
+      </eAnnotations>
+      <appliedProfile href="pathmap://UML_PROFILES/Standard.profile.uml#_0"/>
+    </profileApplication>
+    <profileApplication xmi:id="_FZIeByeAEfCDFeDxjj7ieA">
+      <eAnnotations xmi:id="_FZIeCCeAEfCDFeDxjj7ieA" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="pathmap://UML2_MSL_PROFILES/Default.epx#_fNwoAAqoEd6-N_NOT9vsCA?Default/Default?"/>
+      </eAnnotations>
+      <appliedProfile href="pathmap://UML2_MSL_PROFILES/Default.epx#_a_S3wNWLEdiy4IqP8whjFA?Default?"/>
+    </profileApplication>
+    <profileApplication xmi:id="_FZIeCSeAEfCDFeDxjj7ieA">
+      <eAnnotations xmi:id="_FZIeCieAEfCDFeDxjj7ieA" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="pathmap://UML2_MSL_PROFILES/Deployment.epx#_4OVBUD0TEeKt-L0gyEptgQ?Deployment/Deployment?"/>
+      </eAnnotations>
+      <appliedProfile href="pathmap://UML2_MSL_PROFILES/Deployment.epx#_vjbuwOvHEdiDX5bji0iVSA?Deployment?"/>
+    </profileApplication>
+  </uml:Model>
+  <Standard:Trace xmi:id="_oxF30CeFEfCDFeDxjj7ieA" base_Abstraction="_iu-kYCeFEfCDFeDxjj7ieA"/>
+  <Standard:Trace xmi:id="_qn0v8CeFEfCDFeDxjj7ieA" base_Abstraction="_jx6oECeFEfCDFeDxjj7ieA"/>
+  <Standard:Trace xmi:id="_t0cc8CeFEfCDFeDxjj7ieA" base_Abstraction="_sYDXcCeFEfCDFeDxjj7ieA"/>
+  <Standard:Trace xmi:id="_wBxQICeFEfCDFeDxjj7ieA" base_Abstraction="_ukn8sCeFEfCDFeDxjj7ieA"/>
+  <Standard:Trace xmi:id="_zOY9ICeFEfCDFeDxjj7ieA" base_Abstraction="_x6aMwCeFEfCDFeDxjj7ieA"/>
+  <Standard:Trace xmi:id="_1t66oCeFEfCDFeDxjj7ieA" base_Abstraction="_0BXSMCeFEfCDFeDxjj7ieA"/>
+  <Standard:Trace xmi:id="_5Fq5kCeFEfCDFeDxjj7ieA" base_Abstraction="_3v29MCeFEfCDFeDxjj7ieA"/>
+  <Standard:Trace xmi:id="__Nuc8CeFEfCDFeDxjj7ieA" base_Abstraction="_9chlECeFEfCDFeDxjj7ieA"/>
+</xmi:XMI>
